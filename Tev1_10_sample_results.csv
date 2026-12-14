@@ -1,0 +1,11 @@
+instruction,actual_intent,predicted_intent,correct
+have a problem with the deletion of my {{Account Category}} account,delete_account,contact_customer_service,False
+I don't know what I need to do to downloa the invoice #00108,get_invoice,contact_customer_service,False
+"I would like to submit my feedback about a product, help me",review,contact_customer_service,False
+I'd like to chat withan assistant,contact_human_agent,contact_customer_service,False
+i have to get my invoicxes from {{Person Name}},get_invoice,check_invoice,False
+help using the {{Account Type}} profile,switch_account,contact_customer_service,False
+I want help to see what payment options you accept,check_payment_methods,check_payment_methods,True
+i want a {{Account Category}} account for my dad,create_account,edit_account,False
+I am trying to check the damn withdrawal penalty,check_cancellation_fee,contact_customer_service,False
+shiping to {{Delivery City}},delivery_options,place_order,False

@@ -1,0 +1,11 @@
+index,instruction,actual_category,predicted_category,actual_intent,predicted_intent,correct,time_seconds
+11669,have a problem with the deletion of my {{Account Category}} account,ACCOUNT,ACCOUNT,delete_account,delete_account,True,19.308227100000295
+15438,I don't know what I need to do to downloa the invoice #00108,INVOICE,ORDER,get_invoice,cancel_order,False,15.871023000001514
+22025,"I would like to submit my feedback about a product, help me",FEEDBACK,FEEDBACK,review,review,True,13.01869749999969
+9420,I'd like to chat withan assistant,CONTACT,ACCOUNT,contact_human_agent,edit_account,False,14.599730300000374
+15508,i have to get my invoicxes from {{Person Name}},INVOICE,INVOICE,get_invoice,check_invoice,False,14.607330400000137
+24059,help using the {{Account Type}} profile,ACCOUNT,ACCOUNT,switch_account,switch_account,True,18.130009399999835
+5011,I want help to see what payment options you accept,PAYMENT,PAYMENT,check_payment_methods,check_payment_methods,True,14.00060829999893
+10237,i want a {{Account Category}} account for my dad,ACCOUNT,ACCOUNT,create_account,registration_problems,False,16.786268899999413
+3681,I am trying to check the damn withdrawal penalty,CANCEL,CANCEL,check_cancellation_fee,check_cancellation_fee,True,12.475484999999026
+12229,shiping to {{Delivery City}},DELIVERY,SHIPPING,delivery_options,set_up_shipping_address,False,12.61152790000051

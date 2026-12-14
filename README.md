@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bitext Customer Support Dataset Analysis
 
 ## 1. Project Overview
@@ -127,3 +128,6 @@ Bitext. *Bitext Customer Support LLM Chatbot Training Dataset*. Hugging Face.
 https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
 
 Refer to the dataset card for licensing and usage conditions.
+=======
+# Customer-Request-Classification
+>>>>>>> 6560a608457a39ccd412368b5fc511ca38211c88

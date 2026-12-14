@@ -1,0 +1,11 @@
+instruction,actual_intent,predicted_intent,correct
+have a problem with the deletion of my {{Account Category}} account,delete_account,delete_account,True
+I don't know what I need to do to downloa the invoice #00108,get_invoice,newsletter_subscription,False
+"I would like to submit my feedback about a product, help me",review,newsletter_subscription,False
+I'd like to chat withan assistant,contact_human_agent,set_up_shipping_address,False
+i have to get my invoicxes from {{Person Name}},get_invoice,check_invoice,False
+help using the {{Account Type}} profile,switch_account,change_order,False
+I want help to see what payment options you accept,check_payment_methods,place_order,False
+i want a {{Account Category}} account for my dad,create_account,check_payment_methods,False
+I am trying to check the damn withdrawal penalty,check_cancellation_fee,contact_human_agent,False
+shiping to {{Delivery City}},delivery_options,delivery_options,True

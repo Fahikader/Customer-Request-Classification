@@ -1,0 +1,2 @@
+Model,Method,Sample_Size,Correct_Predictions,Accuracy_Percent,Total_Time_Seconds,Average_Time_Seconds
+Tev1 0.8B,Two-stage,10,4,40.0,277.19311309999466,27.719311309999465
