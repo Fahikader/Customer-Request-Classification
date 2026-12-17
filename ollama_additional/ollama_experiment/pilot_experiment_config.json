@@ -1,0 +1,95 @@
+{
+    "category_descriptions": {
+        "ACCOUNT": "Requests about creating, deleting, updating, accessing, or switching customer accounts and recovering passwords.",
+        "CANCEL": "Requests asking about fees, charges, or penalties associated with cancelling an order.",
+        "CONTACT": "Requests about contacting customer service or speaking with a human agent.",
+        "DELIVERY": "Requests about delivery options and delivery time.",
+        "FEEDBACK": "Customer complaints about products, services, or experiences, and requests or statements about leaving or discussing reviews.",
+        "INVOICE": "Requests about checking or obtaining invoices.",
+        "ORDER": "Requests about placing, changing, cancelling, or tracking orders.",
+        "PAYMENT": "Requests about accepted payment methods or payment problems.",
+        "REFUND": "Requests about refund policies, requesting refunds, or tracking refunds.",
+        "SHIPPING": "Requests about changing or setting up shipping addresses.",
+        "SUBSCRIPTION": "Requests about subscribing to or unsubscribing from newsletters."
+    },
+    "intent_questions": {
+        "cancel_order": "The customer wants to cancel an existing order.",
+        "change_order": "The customer wants to modify an existing order.",
+        "change_shipping_address": "The customer wants to change the shipping address for an order.",
+        "check_cancellation_fee": "The customer asks about fees or charges for cancelling an order.",
+        "check_invoice": "The customer wants to find, locate, view, or check an existing invoice or bill.",
+        "check_payment_methods": "The customer asks which payment methods are accepted.",
+        "check_refund_policy": "The customer asks about the rules or policy for refunds.",
+        "complaint": "The customer is making a complaint about a product, service, or experience.",
+        "contact_customer_service": "The customer wants to contact customer service.",
+        "contact_human_agent": "The customer wants to speak with a real human agent.",
+        "create_account": "The customer wants to create a new account.",
+        "delete_account": "The customer wants to delete their account.",
+        "delivery_options": "The customer asks about available delivery or shipping options.",
+        "delivery_period": "The customer asks how long delivery will take.",
+        "edit_account": "The customer wants to update or change their account information.",
+        "get_invoice": "The customer wants to obtain a copy of an existing invoice or bill, such as by downloading it, receiving it by email, or requesting it to be sent.",
+        "get_refund": "The customer requests a refund for a purchase.",
+        "newsletter_subscription": "The customer wants to subscribe to or unsubscribe from a newsletter.",
+        "payment_issue": "The customer reports a problem with a payment or transaction.",
+        "place_order": "The customer wants to place a new order.",
+        "recover_password": "The customer wants to recover or reset a forgotten password.",
+        "registration_problems": "The customer reports a problem registering or creating an account.",
+        "review": "The customer wants to leave or discuss a review of a product or service.",
+        "set_up_shipping_address": "The customer wants to add or set up a shipping address.",
+        "switch_account": "The customer wants to switch between accounts.",
+        "track_order": "The customer wants to track or locate an existing order.",
+        "track_refund": "The customer wants to check the status of a refund."
+    },
+    "category_to_intents": {
+        "ACCOUNT": [
+            "create_account",
+            "delete_account",
+            "edit_account",
+            "recover_password",
+            "registration_problems",
+            "switch_account"
+        ],
+        "CANCEL": [
+            "check_cancellation_fee"
+        ],
+        "CONTACT": [
+            "contact_customer_service",
+            "contact_human_agent"
+        ],
+        "DELIVERY": [
+            "delivery_options",
+            "delivery_period"
+        ],
+        "FEEDBACK": [
+            "complaint",
+            "review"
+        ],
+        "INVOICE": [
+            "check_invoice",
+            "get_invoice"
+        ],
+        "ORDER": [
+            "cancel_order",
+            "change_order",
+            "place_order",
+            "track_order"
+        ],
+        "PAYMENT": [
+            "check_payment_methods",
+            "payment_issue"
+        ],
+        "REFUND": [
+            "check_refund_policy",
+            "get_refund",
+            "track_refund"
+        ],
+        "SHIPPING": [
+            "change_shipping_address",
+            "set_up_shipping_address"
+        ],
+        "SUBSCRIPTION": [
+            "newsletter_subscription"
+        ]
+    }
+}

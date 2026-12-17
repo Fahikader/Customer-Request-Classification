@@ -1,0 +1,4 @@
+Experiment,Successful requests,Failed requests,Category accuracy (%),Final intent accuracy (%),Conditional intent accuracy (%),Mean Stage 1 time (s),Mean Stage 2 time (s),Mean total time/request (s),Total measured time (s)
+direct_noul,81,0,23.46,17.28,73.68,22.82,0.0,22.82,1848.27
+hierarchical_noul,81,0,69.14,45.68,66.07,10.72,5.14,15.87,1285.46
+hierarchical_choice,81,0,86.42,72.84,84.29,4.56,2.87,7.44,602.44
