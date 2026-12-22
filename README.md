@@ -1,133 +1,144 @@
-<<<<<<< HEAD
-# Bitext Customer Support Dataset Analysis
+# Customer Request Classification
 
 ## 1. Project Overview
 
-This project performs exploratory data analysis (EDA) and data quality checks on the Bitext Customer Support LLM Chatbot Training Dataset. The dataset is loaded directly from Hugging Face and analyzed using Python and Pandas.
+This project investigates and compares traditional machine learning methods and modern decision models for customer request classification using the Bitext Customer Support dataset.
 
-The main objective is to understand the dataset's structure, examine customer support intent and category distributions, identify missing and duplicate records, and assess the dataset's suitability for machine learning-based customer request classification.
+The main objective is to classify customer messages into predefined support intents and compare the models in terms of classification performance, computational efficiency, and practical applicability.
 
-## 2. Dataset Source
+## 2. Dataset
 
 - **Dataset:** Bitext Customer Support LLM Chatbot Training Dataset
-- **Platform:** Hugging Face
-- **URL:** https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
-- **Split:** `train`
+- **Source:** [Hugging Face – Bitext](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset)
+- **Original dataset size:** 26,872 records
+- **Categories:** 11
+- **Intents:** 27
+- **Main text column:** `instruction`
+- **Target column:** `intent`
 
-## 3. Project Structure
+The dataset was divided using a grouped train-test split to prevent identical customer instructions from appearing in both training and testing data.
+
+The final independent test set contains 5,386 requests after the pilot requests and duplicate records were excluded.
+
+## 3. Models
+
+### Traditional machine learning models
+
+Four classifiers were evaluated:
+
+- Multinomial Naive Bayes
+- Logistic Regression
+- Linear Support Vector Machine (SVM)
+- Random Forest
+
+TF-IDF was used to convert customer instructions into numerical features.
+
+### Modern decision models
+
+Two modern models were evaluated using Ollama:
+
+- Laya
+- Tev1 0.8B
+
+These models used hierarchical classification: first predicting the customer-request category and then predicting the intent within that category.
+
+## 4. Evaluation
+
+The traditional classifiers were evaluated on the full independent test set of 5,386 requests.
+
+Laya was evaluated on all 5,386 requests. Tev1 0.8B was evaluated on a smaller sample of 540 requests because of computational limitations.
+
+A common 540-request sample, containing 20 requests per intent, was used to compare all six models.
+
+Evaluation metrics included:
+
+- Accuracy
+- Macro precision
+- Macro recall
+- Macro F1-score
+- Inference time
+
+Confusion matrices and misclassified requests were also examined to support error analysis.
+
+## 5. Repository Structure
 
 ```text
-project/
-├── bittext_data_analysis.py
+Customer-Request-Classification/
+│
+├── Bitext_dataset_analysis_updated.ipynb
 ├── README.md
-└── requirements.txt
+├── images/
+├── images.zip
+│
+├── traditional_results_5386/
+│   ├── traditional_metrics_5386.csv
+│   └── traditional_predictions_5386.csv
+│
+└── ollama_additional/
+    ├── Laya_Tev1_Improved_Pilot.ipynb
+    ├── balanced_test_sample_540.csv
+    ├── laya_predictions_sample_540.csv
+    ├── laya_metrics_sample_540.csv
+    │
+    ├── ollama_experiment/
+    │   └── results/
+    │       ├── laya_final/
+    │       └── tev1_sample_540/
+    │
+    └── traditional_results_540/
+        ├── traditional_metrics_540.csv
+        ├── traditional_predictions_540.csv
+        └── saved_models/
 ```
 
-## 4. Requirements
+## 6. Software and Libraries
 
-The project uses the following Python libraries:
+The project uses Python and the following main libraries:
 
-- `pandas` — for data manipulation and analysis.
-- `datasets` — for loading the dataset from Hugging Face.
+- pandas
+- NumPy
+- scikit-learn
+- Matplotlib
+- joblib
+- requests
+- Ollama
 
-Install the dependencies using:
+The modern decision-model experiments were conducted locally using Ollama.
 
-```bash
-pip install pandas datasets
-```
+Exact software and model versions should be taken from the experiment environment and recorded in the notebooks.
 
-Alternatively, create a `requirements.txt` file containing:
+## 7. Running the Notebooks
 
-```text
-pandas
-datasets
-```
+1. Clone or download this repository.
+2. Install the required Python libraries.
+3. Download the original Bitext dataset from the source above.
+4. Update dataset and results paths if necessary.
+5. Run `Bitext_dataset_analysis_updated.ipynb` for dataset analysis and traditional machine learning experiments.
+6. Run `ollama_additional/Laya_Tev1_Improved_Pilot.ipynb` for the modern decision-model experiments and comparative analysis.
 
-Then run:
+The modern model experiments require Ollama and the corresponding model installations. Previously generated prediction CSV files are included so that the results can be inspected without repeating the experiments.
 
-```bash
-pip install -r requirements.txt
-```
+## 8. Main Findings
 
-## 5. How to Run the Script
+The traditional machine learning models achieved strong intent classification performance on the independent test set.
 
-Make sure Python is installed and an internet connection is available to download the dataset.
+Among the four traditional classifiers, Linear SVM achieved the highest accuracy and macro F1-score in the full 5,386-request evaluation.
 
-Run the following command from the project directory:
+On the common 540-request sample, Linear SVM also achieved the strongest intent classification performance among the six evaluated models.
 
-```bash
-python bittext_data_analysis.py
-```
-
-The script downloads the training split from Hugging Face, converts it into a Pandas DataFrame, and prints the analysis results to the terminal.
-
-## 6. Analysis Performed
-
-The script performs the following checks:
-
-1. **Dataset structure:** Displays the number of rows, columns, and data types.
-2. **Missing values:** Counts missing values in each column and displays affected records.
-3. **Duplicate records:** Counts completely duplicated rows.
-4. **Duplicate customer requests:** Identifies repeated `instruction` texts.
-5. **Intent distribution:** Displays the frequency of each intent and the number of unique intents.
-6. **Intent class percentages:** Calculates the percentage distribution of intent labels.
-7. **Instruction length:** Calculates the mean, median, minimum, and maximum word counts.
-8. **Conflicting intents:** Identifies identical instructions associated with multiple intent labels.
-9. **Category distribution:** Examines category frequencies and the number of unique intents per category.
-10. **Rare categories:** Identifies categories with fewer than five records.
-11. **Blank instructions:** Counts instructions that are empty or contain only whitespace.
-
-## 7. Expected Results
-
-When executed, the script prints descriptive statistics and data quality information, including:
-
-- Dataset dimensions and column data types.
-- Missing-value and duplicate-record counts.
-- Repeated customer requests.
-- Intent and category distributions.
-- Intent class percentages.
-- Customer instruction length statistics.
-- Instructions associated with multiple intents.
-- Rare categories and blank instructions.
-
-The exact results depend on the dataset version downloaded from Hugging Face.
-
-## 8. Relevance to Machine Learning
-
-The analysis helps determine whether the dataset is appropriate for supervised customer support text classification.
-
-The findings can guide subsequent steps, including data cleaning, duplicate handling, class imbalance analysis, text preprocessing, feature extraction, and model selection.
-
-The dataset can be used to investigate classification algorithms such as Naive Bayes, Logistic Regression, Support Vector Machines, Decision Trees, and Random Forest.
+The modern decision models used a different, hierarchical classification approach. Their results and computational requirements are discussed in the project notebooks.
 
 ## 9. Limitations
 
-This script focuses on exploratory analysis and data quality assessment. It does not perform text preprocessing, train machine learning models, or calculate classification performance metrics.
+- Tev1 0.8B was evaluated on 540 requests rather than the full 5,386-request test set because of computational limitations.
+- Traditional classifiers performed direct intent classification, while Laya and Tev1 0.8B used hierarchical classification.
+- Inference times depend on the hardware and software environment.
+- Results are based on the selected Bitext dataset and may not generalise to every customer-support system.
 
-Repeated instructions are not automatically errors, and instructions associated with multiple intents require further investigation before any records are removed.
-
-The rare-category threshold of fewer than five records is an exploratory choice and does not necessarily indicate that a category should be excluded.
-
-Duplicate detection uses exact text matching and does not identify semantically similar requests with different wording.
-
-## 10. Future Improvements
-
-Possible extensions include:
-
-- Visualizing intent and category distributions.
-- Applying text cleaning and normalization.
-- Investigating class imbalance and duplicate records.
-- Splitting the dataset into training, validation, and test sets.
-- Training and comparing classification algorithms.
-- Evaluating models using accuracy, precision, recall, F1-score, and Matthews correlation coefficient (MCC).
-
-## 11. Dataset Attribution
+## 10. Dataset Attribution
 
 Bitext. *Bitext Customer Support LLM Chatbot Training Dataset*. Hugging Face.
 
 https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
 
-Refer to the dataset card for licensing and usage conditions.
-=======
-# Customer-Request-Classification
->>>>>>> 6560a608457a39ccd412368b5fc511ca38211c88
+Please refer to the dataset card for licensing and usage conditions.
