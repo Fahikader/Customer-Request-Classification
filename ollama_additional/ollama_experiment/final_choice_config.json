@@ -1,0 +1,97 @@
+{
+    "category_question": "Select the single category that best matches the customer's request.",
+    "intent_question": "Select the single intent that best matches the customer's request within this category.",
+    "category_descriptions": {
+        "ACCOUNT": "Requests about creating, deleting, updating, accessing, or switching customer accounts and recovering passwords.",
+        "CANCEL": "Requests asking about fees, charges, or penalties associated with cancelling an order.",
+        "CONTACT": "Requests about contacting customer service or speaking with a human agent.",
+        "DELIVERY": "Requests about delivery options and delivery time.",
+        "FEEDBACK": "Customer complaints about products, services, or experiences, and requests or statements about leaving or discussing reviews.",
+        "INVOICE": "Requests about checking or obtaining invoices.",
+        "ORDER": "Requests about placing, changing, cancelling, or tracking orders.",
+        "PAYMENT": "Requests about accepted payment methods or payment problems.",
+        "REFUND": "Requests about refund policies, requesting refunds, or tracking refunds.",
+        "SHIPPING": "Requests about changing or setting up shipping addresses.",
+        "SUBSCRIPTION": "Requests about subscribing to or unsubscribing from newsletters."
+    },
+    "intent_descriptions": {
+        "cancel_order": "The customer wants to cancel an existing order.",
+        "change_order": "The customer wants to modify an existing order.",
+        "change_shipping_address": "The customer wants to modify, correct, or update an existing shipping or delivery address.",
+        "check_cancellation_fee": "The customer asks about fees or charges for cancelling an order.",
+        "check_invoice": "The customer wants to find, locate, view, or check an existing invoice or bill.",
+        "check_payment_methods": "The customer asks which payment methods are accepted.",
+        "check_refund_policy": "The customer asks about refund rules, eligibility, conditions, or circumstances in which a refund can be requested.",
+        "complaint": "The customer is making a complaint about a product, service, or experience.",
+        "contact_customer_service": "The customer wants general customer service contact information or ways to reach support, such as phone numbers, email addresses, contact details, or service hours.",
+        "contact_human_agent": "The customer explicitly wants to speak, chat, or communicate with a real human representative, live agent, or person.",
+        "create_account": "The customer wants to open or create a new account, including asking how to register or choosing an account type or plan.",
+        "delete_account": "The customer wants to delete their account.",
+        "delivery_options": "The customer asks about available delivery or shipping methods, shipping options, or whether delivery is available to a particular location.",
+        "delivery_period": "The customer asks about the expected delivery time, how long shipping will take, or when an order or package will arrive.",
+        "edit_account": "The customer wants to update or change their account information.",
+        "get_invoice": "The customer wants to obtain a copy of an existing invoice or bill, such as by downloading it, receiving it by email, or requesting it to be sent.",
+        "get_refund": "The customer wants to request or obtain money back for a purchase, or asks when they will receive the requested refund.",
+        "newsletter_subscription": "The customer wants to subscribe to or unsubscribe from a newsletter.",
+        "payment_issue": "The customer reports a problem with a payment or transaction.",
+        "place_order": "The customer wants to place a new order.",
+        "recover_password": "The customer wants to recover or reset a forgotten password.",
+        "registration_problems": "The customer reports an error, difficulty, or issue encountered during account registration or sign-up and wants help resolving it.",
+        "review": "The customer wants to leave or discuss a review of a product or service.",
+        "set_up_shipping_address": "The customer wants to enter, add, submit, or set up a new or additional shipping or delivery address.",
+        "switch_account": "The customer wants to switch between accounts.",
+        "track_order": "The customer wants to track or locate an existing order.",
+        "track_refund": "The customer wants to check the status, progress, processing, or latest updates of an existing refund."
+    },
+    "category_to_intents": {
+        "ACCOUNT": [
+            "create_account",
+            "delete_account",
+            "edit_account",
+            "recover_password",
+            "registration_problems",
+            "switch_account"
+        ],
+        "CANCEL": [
+            "check_cancellation_fee"
+        ],
+        "CONTACT": [
+            "contact_customer_service",
+            "contact_human_agent"
+        ],
+        "DELIVERY": [
+            "delivery_options",
+            "delivery_period"
+        ],
+        "FEEDBACK": [
+            "complaint",
+            "review"
+        ],
+        "INVOICE": [
+            "check_invoice",
+            "get_invoice"
+        ],
+        "ORDER": [
+            "cancel_order",
+            "change_order",
+            "place_order",
+            "track_order"
+        ],
+        "PAYMENT": [
+            "check_payment_methods",
+            "payment_issue"
+        ],
+        "REFUND": [
+            "check_refund_policy",
+            "get_refund",
+            "track_refund"
+        ],
+        "SHIPPING": [
+            "change_shipping_address",
+            "set_up_shipping_address"
+        ],
+        "SUBSCRIPTION": [
+            "newsletter_subscription"
+        ]
+    }
+}

@@ -1,0 +1,541 @@
+instruction,true_intent,Naive Bayes,Logistic Regression,Linear SVM,Random Forest
+i do not know what i need to do to close afreemium account,delete_account,delete_account,delete_account,delete_account,delete_account
+show early termination charge,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+I don't know how to see the restitution status,track_refund,track_refund,track_refund,track_refund,track_refund
+seebill from {{Person Name}},check_invoice,get_invoice,check_invoice,check_invoice,check_invoice
+I have a problem setting the secondary delivery address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+where do i check the early termination charge,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+change details on gold account,edit_account,edit_account,edit_account,edit_account,edit_account
+I have to retrieve the key of my user account,recover_password,recover_password,recover_password,recover_password,recover_password
+tell me about the subscription to your corporate newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+"I need to purchase a product, how can I do it?",place_order,place_order,place_order,place_order,place_order
+I want help canceling order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+i need assistance to list the accepted payment options,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+need to retrioeve my pin,recover_password,recover_password,recover_password,recover_password,recover_password
+i dont know how i can check the early termination charges,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+what do i have to do to check how  long the shipment takes,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+i dont know how i can talk with someone,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+using premium account,switch_account,switch_account,switch_account,switch_account,switch_account
+I want to check what payment options you accept,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+check refund status,track_refund,track_refund,track_refund,track_refund,track_refund
+the delivery address changed,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+notifyu of payment issues,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+could you help me to speak with an operator?,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+correcting information on gold account,edit_account,edit_account,edit_account,edit_account,edit_account
+can i check what hours i can call customer assitsance,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+my new shipipng address is invalid i need help,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+is it possible to cancel order {{Order Number}} ?,cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+wanna chat with a person,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+I don't know what I have to do to sign up to your newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I need help cancelling order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I am calling to download the bill #12588,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+wqnna notify of an error with payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+I need help speaking with customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+assistance checking what shipment options you offer,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+I have troubles submitting the shipping address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+unsubscribe to your damn company newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I try to know if there are any updates on my restitution,track_refund,track_refund,track_refund,track_refund,track_refund
+I have got to reset my user account access key,recover_password,recover_password,recover_password,recover_password,recover_password
+where to check the withdrawal penalty?,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+I want to speak with someone,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+help to see how soon can I expect the article,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+"I paid {{Currency Symbol}}{{Refund Amount}} for a product, is it possible to get a refund?",get_refund,get_refund,get_refund,get_refund,get_refund
+where can i switch to  the {{Account Category}} account,switch_account,switch_account,switch_account,switch_account,switch_account
+I need assistance lodging a claim,complaint,complaint,complaint,complaint,complaint
+want assistance writing a review,review,review,review,review,review
+help me contacting customer assistance,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+how can i ese the cancellation penalties,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+can uhelp me solve an error with payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+"I have to purchase an article, how can I do it?",place_order,place_order,place_order,place_order,place_order
+i need help to check the rebate current status,track_refund,track_refund,track_refund,track_refund,track_refund
+I have to add something to order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+how can i get information about  my pro account deletion,delete_account,delete_account,delete_account,delete_account,delete_account
+show me purchase {{Order Number}} statud,track_order,track_order,change_order,track_order,change_order
+change to freemium acount,switch_account,switch_account,switch_account,switch_account,switch_account
+I am trying to cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+how can i know if there is anything wrong with my refund,track_refund,track_refund,track_refund,track_refund,track_refund
+where can I request refunds of my money?,get_refund,get_refund,get_refund,get_refund,get_refund
+help checking what payment methods are accepted,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+is there an address to elave feedback about a product,review,review,review,review,review
+I need to inform of an error with online payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+can ya help me making a claim against ur business,complaint,complaint,complaint,complaint,complaint
+where can I see what shipping methods are available?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+I need assistance downloading invoice #85632,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+wanna see the early exit penalty how can i do it,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+help checking my restitution status,track_refund,track_refund,track_refund,track_refund,track_refund
+I have to check the withdrawal fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+how to change to the gold account?,switch_account,switch_account,switch_account,switch_account,switch_account
+I try to set up the delivery address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+i cant pay i have to notify of problems with online payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+I call to see when my goddamn package is going to arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I have to check in what cases can I ask for refunds,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+can I see the early exit charge?,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+assistance filing a customer complaint against your business,complaint,complaint,complaint,complaint,complaint
+where could I request refunds?,get_refund,get_refund,get_refund,get_refund,get_refund
+open platinum account for wife,create_account,create_account,create_account,create_account,create_account
+help me to check the withdrawal fees,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+I do not know how to check the delivery methods,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+helpme seeing the early exit fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+have problems with a {{Account Type}} account removal,delete_account,delete_account,delete_account,delete_account,delete_account
+can you helpme opening a {{Account Category}} account?,create_account,create_account,create_account,create_account,create_account
+I want assistance looking for my invoice #12588,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I don't know how to speak with a fucking assistant,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+edit order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+where could i find my invoice #00108,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+how to see at what time customer support available is?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+i need help with cancelliung order {{Order Number}},cancel_order,cancel_order,change_order,change_order,cancel_order
+is it possible to cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+where can I set up the secondary delivery address?,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+i nerd help to add some items to purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+help me receive the corporate newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+what do I have to do to locate the bill from {{Person Name}}?,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+can I give a quick look at bill #37777?,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+help me lodge a consumer claim against ur organization,complaint,complaint,complaint,complaint,complaint
+help me check how long it takes for my package to arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+help to see in what situations can I ask  for refunds,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+assistance to notify of issues with online payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+"I have got to see how long refunds take, help me",check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I cannot report a problem with signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+want assistance to cancel order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+updating info on {{Account Type}} account,edit_account,edit_account,edit_account,edit_account,edit_account
+i do not know what to do to send feedback about ur products,review,review,review,review,review
+need help with canceling purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I don't know how I can get the invoice #85632,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+add item to order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+I want to change to the premium account,switch_account,switch_account,switch_account,switch_account,switch_account
+"I ain't happy with your work, file a consumer claim",complaint,complaint,complaint,complaint,complaint
+can you help me correct the address?,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+help me to check my bill from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+i do not know how to recover my account pass,recover_password,recover_password,recover_password,recover_password,recover_password
+how can I contact an agent?,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+where do I check what shipment methods are available?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+i dont know what to do to track my rebate,track_refund,track_refund,track_refund,track_refund,track_refund
+can you help me to acquire an few of your product?,place_order,place_order,place_order,place_order,place_order
+I want assistance writing a comment about your products,review,review,review,review,review
+I do not know how to sign up to the newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+could I place a damn order from {{Delivery Country}}?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+can I get the bill from {{Person Name}}?,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+i have got to see the current status of order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+is it possible to reset my user account key?,recover_password,recover_password,recover_password,recover_password,recover_password
+how to get my bills from {{Person Name}},get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+i want assistance to close the {{Account Category}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+I would like to check if there are any news on the refund,track_refund,track_refund,track_refund,track_refund,track_refund
+help using the premium profile,switch_account,switch_account,switch_account,switch_account,switch_account
+acquire afew of ur item,place_order,place_order,place_order,place_order,place_order
+I do not know what to do to see the cancellation charges,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+what do i need to do to buy a product,place_order,place_order,place_order,place_order,place_order
+I want assistance to request reimbursements of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+I try to cancel the newsletter subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+need help to receive ur company newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+help lodging a consumer reclamation against your business,complaint,complaint,complaint,complaint,complaint
+what do I need to do to see what delivery options you offer?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+I need to check in which situations can I requst a refund,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I want assistance earning a few of your product,place_order,place_order,place_order,place_order,place_order
+opening new pro account,create_account,create_account,create_account,create_account,create_account
+i have got to see what hours i can call customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I have problems with opening my {{Account Type}} account,create_account,create_account,create_account,create_account,create_account
+where to shop some of ur item,place_order,place_order,place_order,place_order,place_order
+I need assistance to locate order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+i have issues setting a different shipping address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+I want help creating a pro account,create_account,create_account,create_account,create_account,create_account
+modifying details on pro account,edit_account,edit_account,edit_account,edit_account,edit_account
+can ya help me to notify of an error with  signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+i havegot to cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+support regarding online pamyent,payment_issue,payment_issue,payment_issue,payment_issue,contact_customer_service
+their is a problem trying to correct my delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I don't know how to open a platinum account for my dad,create_account,create_account,create_account,create_account,create_account
+want assistance submitting my feedback for a service,review,review,review,review,review
+I don't know what to do to notify of registration issues,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+i want help seeing my reimbursement status,track_refund,track_refund,track_refund,track_refund,track_refund
+I have to see the status of purchase {{Order Number}},track_order,track_order,track_order,track_order,track_order
+can I add a damn item to purchase {{Order Number}}?,change_order,change_order,change_order,change_order,change_order
+help to check how soon can I expect the purchase,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+can you tell me more about updating the address?,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I have got to report an error with signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+i need help to see what shipment options i have,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+can i inform of rwgistration errors,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+want assistance obtaining reimbursements,get_refund,get_refund,get_refund,get_refund,get_refund
+help me lodge a claim against your business,complaint,complaint,complaint,complaint,complaint
+can I see under what circumstances can I request a refund?,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+can I check  how soon can I expect my package?,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I need hnelp to solve a trouble with online payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+want assistance to edit  purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+need assistance seeing ur accepted payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+what do I havew to do to earn a few of your article?,place_order,place_order,place_order,place_order,place_order
+I can't set my new delivery address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+"I can't pay, help to inform of issues with payment",payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+assistance canging my shipping address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,set_up_shipping_address
+i have paid {{Currency Symbol}}{{Refund Amount}} for these products i want my money back,get_refund,get_refund,get_refund,get_refund,get_refund
+assistance removing something from purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+I can't pay  for order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+is there a way to submit some feedback for ur services,review,review,review,review,review
+where can i check the cancellation penalty,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+i have a question about the deletion of a {{Account Category}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+assistance using the freemium profile,switch_account,switch_account,switch_account,switch_account,switch_account
+checking purchase {{Order Number}} current status,track_order,track_order,track_order,track_order,track_order
+i have to send feedback can i get some help,review,review,review,review,review
+i need assistance to take a quick look at invoicee #00108,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I do not know what I need to do to contact someone,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+can uhelp me correct my personal details,edit_account,edit_account,edit_account,edit_account,edit_account
+how to add an article to order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+help me to check how soon can I expect the damn article,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+changing details on {{Account Category}} account,edit_account,edit_account,edit_account,edit_account,edit_account
+want assistance switching to the {{Account Category}} account,switch_account,switch_account,switch_account,switch_account,switch_account
+i need assistance to cancel order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I'm trying to list ur payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+I have entered a wrong delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I don't know how I can close my platinum account,delete_account,delete_account,delete_account,delete_account,delete_account
+"I can't find bill #00108, send it to me",get_invoice,get_invoice,check_invoice,get_invoice,check_invoice
+i dont know how i can cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+i do nmot know what to do to change my delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+shop several articles,place_order,place_order,place_order,place_order,place_order
+assistance canceling the last order,cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I need assistance to reset my user profile password,recover_password,recover_password,recover_password,recover_password,recover_password
+i dont know what i need to do to remove the {{Account Category}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+I do not know how to see the termination charges,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+wanna check the status of order {{Order Number}} could uelp me,track_order,track_order,track_order,track_order,track_order
+what do I need to do to check your allowed payment options?,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+unsubscribe from your company newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I want help updating the details included on my user account,edit_account,edit_account,edit_account,edit_account,edit_account
+want assistance to delete an item from orer {{Order Number}},change_order,change_order,change_order,change_order,change_order
+i dont know how i can see the current status of the rebate,track_refund,track_refund,track_refund,track_refund,track_refund
+need assistance leaving a commnet for your services,review,review,review,review,review
+assistance to switch an item of purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+where to cancel purchase {{Order Number}}?,cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+is it possible to contact a human agent?,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+help me tracking order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+help me listing your accepted payment modalities,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+"I have to update order {{Order Number}}, I need assistance",change_order,change_order,change_order,change_order,change_order
+assistance to make a customer claim agaisnt ur organization,complaint,complaint,complaint,complaint,complaint
+could I see the current status of order {{Order Number}}?,track_order,track_order,track_order,track_order,track_order
+I want assistance checking the allowed payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+need assistance to list the accepted payment modalities,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+i have to update the data on my user how do i do it,edit_account,edit_account,edit_account,edit_account,edit_account
+i aint registered yet could i create a bloody gold acocunt,create_account,create_account,create_account,create_account,create_account
+I have got to check what hours I can call customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+i never use the pro account i need help deleting it,delete_account,delete_account,delete_account,delete_account,delete_account
+I have problems with the termination of a {{Account Type}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+where to file a customer reclamation against your company ?,complaint,complaint,complaint,complaint,complaint
+assistance talking to an agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+have a question about my PIN reset,recover_password,recover_password,recover_password,recover_password,recover_password
+"I am experiencing issues trying to sign up, what can I do ?",registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+what do i have to do to close the {{Account Type}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+editing information on premium account,edit_account,edit_account,edit_account,edit_account,edit_account
+can you help me retrieve my user PIN code?,recover_password,recover_password,recover_password,recover_password,recover_password
+could you help me checking the refund current status?,track_refund,track_refund,track_refund,track_refund,track_refund
+"my experience with you has been bad, make a customer claim",complaint,complaint,complaint,complaint,complaint
+how do I restore the password of my account?,recover_password,recover_password,recover_password,recover_password,recover_password
+cancellation penalty,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+i have to change the personal data can ya help me,edit_account,edit_account,edit_account,edit_account,edit_account
+I don't know what to do to delete a gold account,delete_account,delete_account,delete_account,delete_account,delete_account
+tell me what hours I can call customer service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+what do i have to do to talk to a person,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+i need assistance to check purchase {{Order Number}} status,track_order,track_order,track_order,track_order,track_order
+help me to restore the key of my user,recover_password,recover_password,recover_password,recover_password,recover_password
+how can I restore the password of my user profile?,recover_password,recover_password,recover_password,recover_password,recover_password
+can I talk with a bloody agent?,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+help to locate the bill from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+can you help me check the acepted payment modalities?,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+is it possible to ask for an rebate of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+need to file a complaint against ur company,complaint,complaint,complaint,complaint,complaint
+"I have got to locate bill #85632, how do I do it?",check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I want help filing a customer complaint,complaint,complaint,complaint,complaint,complaint
+"I have got to see how long the delivery takes, I need help",delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I am trying to inform of a problem with a signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+i dont know what to do to send my feedback for ur products,review,review,review,review,review
+how can I purchase a few of your product?,place_order,place_order,place_order,place_order,place_order
+check bill #12588,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I need help to see what payment methods are allowed,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+anyone available at customer assistance,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I want assistance to call customer service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+chat with a human agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+"I have paid {{Currency Symbol}}{{Refund Amount}} for this article, how to obtain a rebate?",get_refund,get_refund,get_refund,get_refund,get_refund
+assistance to check the cancellation fees,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+can uhelp me subscribe to ur newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+is it possible to order from {{Delivery City}} ?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+need assistance to see the eta of purcase {{Order Number}},track_order,track_order,track_order,track_order,track_order
+i want assitsance to check ur allowed payment modalities,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+downloading invoice from {{Person Name}},get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+cancel my corporate newsletter subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+"I have to purchase some of your article, help me",place_order,place_order,place_order,place_order,place_order
+I do not know how to send feedback for your services,review,review,review,review,review
+i want help notifying of a signup problem,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+I don't know how to check when my parcel is going to arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I want help to inform of an issue with online payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+report registration problem,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+I want help downloading bill #00108,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+how could I add several products to order {{Order Number}}?,change_order,change_order,change_order,change_order,change_order
+help me to see how long reimbursements take,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I have to check what shipment methods you offer,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+help seeing order {{Order Number}} status,track_order,track_order,track_order,track_order,track_order
+support trying to change my delivefy address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+need help listing the payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+"I have to edit the info on my profile, how to do it?",edit_account,edit_account,edit_account,edit_account,edit_account
+i want information about cancel my newsletter subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+help me check how soon can I expect my fucking product,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+i want assistance to buy some products,place_order,place_order,place_order,place_order,place_order
+help me to make a customer claim,complaint,complaint,complaint,complaint,complaint
+i have got to check when my shipment is gonna arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I want help informing of a signup problem,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+"I need to swqap something of purchase {{Order Number}}, help me",change_order,change_order,change_order,change_order,change_order
+what do i have to do to subscribe to ur company newsleter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I don't know what to do to contact an assistant,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+i have got to correct the personal details,edit_account,edit_account,edit_account,edit_account,edit_account
+how can i file a complaint  against ur organization,complaint,complaint,complaint,complaint,complaint
+I want assistance to inform of errors with registrations,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+help me to file a consumer reclamation against your company,complaint,complaint,complaint,complaint,complaint
+I have got to send some feedback for a product,review,review,review,review,review
+I'd like to use the {{Account Type}} account could uhelp me,switch_account,switch_account,switch_account,switch_account,switch_account
+help seeing in which situations can I request my money back,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+help recovering my userpassword,recover_password,recover_password,recover_password,recover_password,recover_password
+I want assistance to see my invoice from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+"I ain't happy with your work, help lodging a consumer claim",complaint,complaint,complaint,complaint,complaint
+I want information about the removal of my {{Account Type}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+I want assistance to download the invoices from {{Person Name}},get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+can i look for bill #37777,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I have a question about opening user profiles,registration_problems,create_account,create_account,registration_problems,registration_problems
+i do not know how i can update the info included on my user,edit_account,edit_account,edit_account,edit_account,edit_account
+help buying some of your product,place_order,place_order,place_order,place_order,place_order
+"I hav to see your refund policy, how can I do it?",check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I don't know what I have to do to contact a person,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+another {{Account Category}} account for father,create_account,create_account,create_account,create_account,create_account
+is it possible to place an order from {{Delivery City}} ?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+where do i receive reimbursements of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+I want help using the pro profile,switch_account,switch_account,switch_account,switch_account,switch_account
+I have a problem setting a delivery address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+"I paid {{Refund Amount}} dollars for this item, I want to obtain a refund",get_refund,get_refund,get_refund,get_refund,get_refund
+where do i notify of issues with signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+need help to download my invoice #37777,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+help me see in what situations can I request reimbursements,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+want assistance to ask for a restitution of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+help canceling my standard account,delete_account,delete_account,delete_account,delete_account,delete_account
+"I have to enter a new shipping address, how do I do it?",set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+create user,create_account,create_account,create_account,create_account,create_account
+I have to see in what cases can I request my money back,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+what do I need to do to track order {{Order Number}}?,track_order,track_order,track_order,track_order,track_order
+I need assistance to receive a rebate of money,get_refund,get_refund,get_refund,get_refund,get_refund
+change to platinum acount,switch_account,switch_account,switch_account,switch_account,switch_account
+can you help me retrieve the access key of my user account?,recover_password,recover_password,recover_password,recover_password,recover_password
+changkng to {{Account Category}} account,switch_account,switch_account,switch_account,switch_account,switch_account
+order anitem,place_order,change_order,change_order,place_order,change_order
+I have to get compensations of money,get_refund,get_refund,get_refund,get_refund,get_refund
+correcting infornation on {{Account Type}} account,edit_account,edit_account,edit_account,edit_account,edit_account
+help restoring the password of my profile,recover_password,recover_password,recover_password,recover_password,recover_password
+i want assistance to notify of problems with online payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+I do not know what to do to obtain a rebate,get_refund,get_refund,get_refund,get_refund,get_refund
+I want help checking the payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+help me check what hours i can reach customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I would like to cancel the subscription to your newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+want help informing of a trouble with payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+help me solve troubles with payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+how can I download the invoices from {{Person Name}}?,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+I try to file a complaint against your organization,complaint,complaint,complaint,complaint,complaint
+can you help me earning some items?,place_order,place_order,place_order,place_order,place_order
+cancel {{Account Category}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+I don't know what I need to do to change to the pro account,switch_account,switch_account,switch_account,switch_account,switch_account
+want help to  inform of errors with signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+"I need to talk with customer assistance, can you help me?",contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+what do i need to do to dowjload my bill #00108,get_invoice,get_invoice,check_invoice,check_invoice,check_invoice
+check under which circumstances can I request my money back,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+help me contact aperson,contact_human_agent,contact_customer_service,contact_human_agent,contact_human_agent,contact_human_agent
+"I am looking for the delivery methods, I need assistance",delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+"I never use my goddamn {{Account Type}} account, assistance removing it",delete_account,delete_account,delete_account,delete_account,delete_account
+I try to see the available payment options,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+see ur reimbursement policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+help me make an order,place_order,place_order,place_order,place_order,place_order
+I don't know what I need to do to remove a standard account,delete_account,delete_account,delete_account,delete_account,delete_account
+I needassistance sending some feedback about your company,review,review,review,review,review
+I need help checking if there are any updates on my refund,track_refund,track_refund,track_refund,track_refund,track_refund
+help me check in which cases can I ask to be reimbursed,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+i need help seeing if there are any news on the rebate,track_refund,track_refund,track_refund,track_refund,track_refund
+"I want to modify the info on my user, I need assistance",edit_account,edit_account,edit_account,edit_account,edit_account
+troubles setting my secondary shipping address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+assistance to see the ETA of the order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+see your allowed payment options,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+assistance to know if there are any news on my refund,track_refund,track_refund,track_refund,track_refund,track_refund
+I need assistance solving a trouble with payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+how long do refunds take?,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I'm trying to retrieve the password of my profile,recover_password,recover_password,recover_password,recover_password,recover_password
+where to update the shipping address?,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+i do not know how i can check the eta of order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+I want assistance seeing the bloody cancellation fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+edit information on {{Account Type}} account,edit_account,edit_account,edit_account,edit_account,edit_account
+I do not know what I have to do to check my bill #12588,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+is it possible to see what shipping options I have?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+i cant speak with a person,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+is it possible to notify of an error with signup?,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+how to file a customer claim against your organization?,complaint,complaint,complaint,complaint,complaint
+how can i cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+chnaging order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+I want assistance to swap some items of order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+help to call customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+filing consumer reclamation against your business,complaint,complaint,complaint,complaint,complaint
+I don't know how t leave an opinion about a product,review,review,review,review,review
+assistancesolving a trouble with payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+question about the rermoval of a {{Account Category}} account,delete_account,delete_account,delete_account,delete_account,delete_account
+help locating my bill from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+help me chsnge the delivery address,change_shipping_address,set_up_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+can you help me seeing the methods for shipping?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+how do I retrieve the password of my user profile?,recover_password,recover_password,recover_password,recover_password,recover_password
+where could I sign up to your fucking company newslettrer?,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+"the secondary shipping address is not valid, help me",set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+i have got to call customer service i need help,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I have to report signup errors,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+I do not know how I can correct my shgipping address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+can you help me switching to the pro account?,switch_account,switch_account,switch_account,switch_account,switch_account
+i try to report a problem with a registration,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+opening new premium account for daughter,create_account,create_account,create_account,create_account,create_account
+correct info on {{Account Type}} account,edit_account,edit_account,edit_account,edit_account,edit_account
+I don't know how to receive the company newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I try to check what shipment methods I have,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+I want help to leave feedback for your services,review,review,review,review,review
+I need assistance to cancel order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I want help to check the methods for delivery,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+need help using the freemium account,switch_account,switch_account,switch_account,switch_account,switch_account
+"I want to check the payment options, I need assistance",check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+i dont know what i need to do to remove the platinum account,delete_account,delete_account,delete_account,delete_account,delete_account
+what do i need to do to submit the new shipping address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+new pro acount for wife,create_account,create_account,create_account,create_account,create_account
+I need help entering the shipping address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+can you help me speaking to customer assistance?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+need help to take a quick look at my invoice from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+update data on {{Account Type}} cacount,edit_account,edit_account,edit_account,edit_account,edit_account
+help with creating a standard account,create_account,create_account,create_account,create_account,create_account
+i do not know how to check the early termination fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+I am trying to update my shipping address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I want help to edit order {{Order Number}},change_order,change_order,change_order,change_order,change_order
+I need help checking how long the shipment takes,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+how to ask for reimbursements of money,get_refund,get_refund,get_refund,get_refund,get_refund
+want help opening a {{Account Type}} account for my daughter,create_account,create_account,create_account,create_account,create_account
+how do I use the premium account?,switch_account,switch_account,switch_account,switch_account,switch_account
+add product to purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+could i submit my secondary shipping address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+question about the removal of a standard account,delete_account,delete_account,delete_account,delete_account,delete_account
+where to check how soon can I expect the shipment?,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I want assistance reporting a trouble with payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+wanna modify the details on my user profile can ya help me,edit_account,edit_account,edit_account,edit_account,edit_account
+help me get in touch with customer support,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I need help to earn several producst,place_order,place_order,place_order,place_order,place_order
+i need assistance to set my new delovery address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+help me seeing in which situations can I request a refund,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I want assistance to check the withdcrawal charge,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+what do i have to do to check  ur damn reimbursement policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I have to see in which situations can I ask to be refunded,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+i expect a damn restitution of {{Refund Amount}} dollars was it processed,track_refund,track_refund,track_refund,track_refund,track_refund
+need help with cancelling order {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+want help to request a compensation of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+I want help receiving the corporate newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+can you help me to see the withdrawal fee?,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+I don't know what I have to do to download my bill #12588,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+can ya help me cancel purchzse {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+I do not know what to do to lodge a customer claim,complaint,complaint,complaint,complaint,complaint
+i have got to edit my delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+i do not know whzt to do to inform of a problem with payment,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+I cannot see order {{Order Number}} status,track_order,track_order,track_order,track_order,track_order
+where can i submit fedback for ur products,review,review,review,review,review
+create freemium account,create_account,create_account,create_account,create_account,create_account
+I have to restore my profile PIN,recover_password,recover_password,recover_password,recover_password,recover_password
+is it possible to see when my product is going to arrive?,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+use {{Account Type}} account,switch_account,switch_account,switch_account,switch_account,switch_account
+I want help to enter my secondary delivery adrdess,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+where to obtain a refund of my money?,get_refund,get_refund,get_refund,get_refund,get_refund
+"I never make use of my {{Account Category}} account, help canceling it",delete_account,delete_account,delete_account,delete_account,delete_account
+open pro cacount for wife,create_account,create_account,create_account,create_account,create_account
+opening new freemium account for daughter,create_account,create_account,create_account,create_account,create_account
+I'd like to edit the data included on my user i need help,edit_account,edit_account,edit_account,edit_account,edit_account
+can uhelp me seethe ETA of order {{Order Number}},track_order,track_order,track_order,track_order,track_order
+can you help me see what methods for delivery I have?,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+how do i check the current status of the reimbursement,track_refund,track_refund,track_refund,track_refund,track_refund
+is it possible to see purchase {{Order Number}} current status,track_order,track_order,track_order,track_order,track_order
+what do I have to do to get the bill from {{Person Name}}?,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+I have to unsubscribe to your newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+i dont know what to do to see when mt order is gonna arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+can ya help me to see the ETA of the purchase {{Order Number}},track_order,track_order,track_order,track_order,track_order
+I have problems with opening my platinum account,create_account,create_account,create_account,create_account,create_account
+how to contact customer assistance?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+I have problems editing the address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+can i create a gold account,create_account,create_account,create_account,create_account,create_account
+can uhelp me restore the password of my user profile,recover_password,recover_password,recover_password,recover_password,recover_password
+I need to talk to a operator,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+I don't know what I have to do to download the bill #37777,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+check the available delivery options,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+where do I list the available payment options?,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+I have an erroor trying to change the address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+what do I have to do to acquire several products?,place_order,place_order,place_order,place_order,place_order
+assistance to cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+wanna change  to the {{Account Type}} account help me,switch_account,switch_account,switch_account,switch_account,switch_account
+unsubscribe to your company newspetter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I have an issue trying to change the delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+help recovering thr PIN of my profile,recover_password,recover_password,recover_password,recover_password,recover_password
+is it possible tocheck invoice #37777,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+help with creating my standard account,create_account,create_account,create_account,create_account,create_account
+i missed several items in purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+can you help me to report an issue with signup?,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+I am trying to se how long the shipment takes,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+i have go to notify of a problem with a signup,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+can uhelp me to leave some feedback,review,review,review,review,review
+i dont know what to do to submit feedback for a service,review,review,review,review,review
+how can I report troubles with online payments?,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+I need to give a quick look at the invoice from {{Person Name}},check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+could ya help me receive a  rebate,get_refund,get_refund,get_refund,get_refund,get_refund
+I cannot check if there are any news on my rebate,track_refund,track_refund,track_refund,track_refund,track_refund
+tgell me more about a shipping address update,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+want help receiving your newsletter,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+where doi check how soon can i expect my order,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+i dont know how to check what methods for delivery are there,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+"I don't want this item, help me cancel purchase {{Order Number}}",cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
+i need assistance to download the bills from {{Person Name}},get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+I do not know what I nee to do to see the invoice #37777,check_invoice,get_invoice,check_invoice,check_invoice,check_invoice
+is it possible to purchase a few of your article?,place_order,place_order,place_order,place_order,place_order
+would you give me information about the shipping period?,delivery_period,change_shipping_address,delivery_period,delivery_period,delivery_period
+"I want to contact customer support, can I get some help?",contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+would it be possible to obtain a reimbursement of my money,get_refund,get_refund,get_refund,get_refund,get_refund
+i want assistance seeing the compensation current status,track_refund,track_refund,track_refund,track_refund,track_refund
+in what cases can I request the bloody reimbursements?,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+can you help me get the bills from {{Person Name}}?,get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+i have to change ot the {{Account Type}} account how can i do it,switch_account,switch_account,switch_account,switch_account,switch_account
+check if there is anything wrong with my damn restitution,track_refund,track_refund,track_refund,track_refund,track_refund
+i need assistance to egt the invoice from {{Person Name}},get_invoice,get_invoice,check_invoice,check_invoice,get_invoice
+"I have to see the fucking delivery options, how to do it?",delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+"I want to update the address, I need assistance",change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I have to report payment issues,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+i want assistance to change my delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+I nerd to check the ETA of the purchase {{Order Number}},track_order,track_order,track_order,track_order,track_order
+where can I see at what time I can reach customer support?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+i want assistance to leave a comment,review,review,review,review,review
+I need to contact someone,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+help me seeing if there are any updates on the compensation,track_refund,track_refund,track_refund,track_refund,track_refund
+where could I submit a different delivery address?,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+help me to talk to an operator,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+there are issues setting a delivery address up,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+can I see at what time I can reach customer service?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+"I want to see the ETA of order {{Order Number}}, how do I do it?",track_order,track_order,track_order,track_order,track_order
+the deliuvery address changed,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
+help me setting up the new shipping address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+need help checking what shipping options are available,delivery_options,delivery_options,delivery_options,delivery_options,delivery_options
+I have missed some goddamn articles in purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
+"I need to get the bill #00108, how do I do it?",get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+want help to send feedback about a product,review,review,review,review,review
+help me speaking with customer assistance,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
+how couldi see how long it takes for my package to arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+I don't know what to do to speak to someone,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent,contact_human_agent
+I do not know what to do to earn several of yoru item,place_order,place_order,place_order,place_order,place_order
+assistance to recover my user profile access key,recover_password,recover_password,recover_password,recover_password,recover_password
+i do not know how i can switch to the standard account,switch_account,switch_account,switch_account,switch_account,switch_account
+how can I sign up to the newsletter?,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription,newsletter_subscription
+I want help to download the bill from {{Person Name}},get_invoice,get_invoice,get_invoice,get_invoice,get_invoice
+"I need to check your reimbursement policy , help me",check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+I don't know what I have to do to check invoice #00108,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+want help informing of a problem with online payments,payment_issue,payment_issue,payment_issue,payment_issue,payment_issue
+can I check my bill #12588?,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
+I need assistance to send my feedback for your company,review,review,review,review,review
+I have got to request my damn money back,get_refund,check_refund_policy,get_refund,get_refund,get_refund
+"I want to create another bloody {{Account Type}} account, I need help",create_account,create_account,create_account,create_account,create_account
+I have issues setting up a new delivery address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
+want assistance to check in what casew can I request refunds,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy,check_refund_policy
+order change,change_order,change_order,change_order,change_order,change_order
+can you show me the withdrawal penalties?,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee,check_cancellation_fee
+assistance to swee the accepted payment options,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
+I need help to check when will my purchase arrive,delivery_period,delivery_period,delivery_period,delivery_period,delivery_period
+want help to inform of issues with a registration,registration_problems,registration_problems,registration_problems,registration_problems,registration_problems
+"I have to see your fucking payment options, how can I do it?",check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
