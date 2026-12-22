@@ -83,7 +83,7 @@ I don't know how to speak with a fucking assistant,contact_human_agent,contact_h
 edit order {{Order Number}},change_order,change_order,change_order,change_order,change_order
 where could i find my invoice #00108,check_invoice,check_invoice,check_invoice,check_invoice,check_invoice
 how to see at what time customer support available is?,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service,contact_customer_service
-i need help with cancelliung order {{Order Number}},cancel_order,cancel_order,change_order,change_order,cancel_order
+i need help with cancelliung order {{Order Number}},cancel_order,cancel_order,cancel_order,change_order,cancel_order
 is it possible to cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
 where can I set up the secondary delivery address?,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address,set_up_shipping_address
 i nerd help to add some items to purchase {{Order Number}},change_order,change_order,change_order,change_order,change_order
@@ -185,7 +185,7 @@ i need assistance to cancel order {{Order Number}},cancel_order,cancel_order,can
 I'm trying to list ur payment methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods,check_payment_methods
 I have entered a wrong delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
 I don't know how I can close my platinum account,delete_account,delete_account,delete_account,delete_account,delete_account
-"I can't find bill #00108, send it to me",get_invoice,get_invoice,check_invoice,get_invoice,check_invoice
+"I can't find bill #00108, send it to me",get_invoice,get_invoice,get_invoice,get_invoice,check_invoice
 i dont know how i can cancel purchase {{Order Number}},cancel_order,cancel_order,cancel_order,cancel_order,cancel_order
 i do nmot know what to do to change my delivery address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address,change_shipping_address
 shop several articles,place_order,place_order,place_order,place_order,place_order
