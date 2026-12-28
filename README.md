@@ -18,7 +18,9 @@ The main objective is to classify customer messages into predefined support inte
 
 The dataset was divided using a grouped train-test split to prevent identical customer instructions from appearing in both training and testing data.
 
-The final independent test set contains 5,386 requests after the pilot requests and duplicate records were excluded.
+The final held-out test set contains 5,386 requests. The 10 initial decision-model pilot requests and their identical duplicates were excluded before the final evaluation.
+
+**Dataset license:** The original Bitext Customer Support dataset is distributed under the Community Data License Agreement – Sharing, Version 1.0 (CDLA-Sharing-1.0). See the [official license](https://cdla.dev/sharing-1-0/). Published dataset samples in this repository are derived from the original Bitext dataset.
 
 ## 3. Models
 
@@ -44,7 +46,7 @@ These models used hierarchical classification: first predicting the customer-req
 
 ## 4. Evaluation
 
-The traditional classifiers were evaluated on the full independent test set of 5,386 requests.
+The traditional classifiers were evaluated on the full final held-out test set of 5,386 requests.
 
 Laya was evaluated on all 5,386 requests. Tev1 0.8B was evaluated on a smaller sample of 540 requests because of computational limitations.
 
@@ -120,13 +122,13 @@ The modern model experiments require Ollama and the corresponding model installa
 
 ## 8. Main Findings
 
-The traditional machine learning models achieved strong intent classification performance on the independent test set.
+The traditional machine learning models achieved strong intent classification performance on the final held-out test set.
 
 Among the four traditional classifiers, Linear SVM achieved the highest accuracy and macro F1-score in the full 5,386-request evaluation.
 
-On the common 540-request sample, Linear SVM also achieved the strongest intent classification performance among the six evaluated models.
+The traditional machine learning models achieved strong intent classification performance on the final held-out test set of 5,386 requests. Among the four traditional classifiers, Linear SVM achieved the highest accuracy and macro F1-score.
 
-The modern decision models used a different, hierarchical classification approach. Their results and computational requirements are discussed in the project notebooks.
+On the common 540-request sample, Linear SVM achieved the strongest classification performance among the evaluated models. However, the traditional classifiers used direct intent classification, whereas Laya and Tev1 0.8B used hierarchical classification. Therefore, the results should be interpreted in the context of these methodological and computational differences rather than as evidence that one approach is universally superior.
 
 ## 9. Limitations
 
@@ -141,4 +143,8 @@ Bitext. *Bitext Customer Support LLM Chatbot Training Dataset*. Hugging Face.
 
 https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
 
-Please refer to the dataset card for licensing and usage conditions.
+The original dataset is distributed under the Community Data License Agreement – Sharing, Version 1.0 (CDLA-Sharing-1.0).
+
+License: https://cdla.dev/sharing-1-0/
+
+The published data samples in this repository are derived from the original Bitext dataset. Please refer to the original dataset card and license for the applicable usage conditions.
