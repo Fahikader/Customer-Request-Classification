@@ -123,6 +123,10 @@ tev1:0.8b (773M, Q8_0, context 8192).
 
 The modern model experiments require Ollama and the corresponding model installations. Previously generated prediction CSV files are included so that the results can be inspected without repeating the experiments.
 
+Note: The Laya and Tev1 experiment cells take many hours.
+Saved CSV results are in ollama_experiment/results/.
+Do not use "Run All" just to view the results.
+
 ## 8. Main Findings
 
 The traditional machine learning models achieved strong intent classification performance on the final held-out test set.
