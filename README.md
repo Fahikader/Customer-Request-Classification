@@ -107,7 +107,10 @@ The project uses Python and the following main libraries:
 
 The modern decision-model experiments were conducted locally using Ollama.
 
-Exact software and model versions should be taken from the experiment environment and recorded in the notebooks.
+Versions used: Python 3.13.3, scikit-learn 1.10.0, pandas 3.1.2,
+NumPy 2.5.5, Ollama 0.40.22.
+Models: laya:latest (421M, BF16, context 512),
+tev1:0.8b (773M, Q8_0, context 8192).
 
 ## 7. Running the Notebooks
 
@@ -125,8 +128,6 @@ The modern model experiments require Ollama and the corresponding model installa
 The traditional machine learning models achieved strong intent classification performance on the final held-out test set.
 
 Among the four traditional classifiers, Linear SVM achieved the highest accuracy and macro F1-score in the full 5,386-request evaluation.
-
-The traditional machine learning models achieved strong intent classification performance on the final held-out test set of 5,386 requests. Among the four traditional classifiers, Linear SVM achieved the highest accuracy and macro F1-score.
 
 On the common 540-request sample, Linear SVM achieved the strongest classification performance among the evaluated models. However, the traditional classifiers used direct intent classification, whereas Laya and Tev1 0.8B used hierarchical classification. Therefore, the results should be interpreted in the context of these methodological and computational differences rather than as evidence that one approach is universally superior.
 
