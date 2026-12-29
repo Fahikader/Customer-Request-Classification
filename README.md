@@ -70,7 +70,6 @@ Customer-Request-Classification/
 ├── Bitext_dataset_analysis_updated.ipynb
 ├── README.md
 ├── images/
-├── images.zip
 │
 ├── traditional_results_5386/
 │   ├── traditional_metrics_5386.csv
