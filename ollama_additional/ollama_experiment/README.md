@@ -44,4 +44,4 @@ All 243 runs (81 requests x 3 configurations) finished without errors.
 - Running the notebook requires Python, the required packages, Ollama and the Laya model.
 
 ## Status
-Pilot completed. Further evaluation depends on supervisor feedback.
+Pilot completed. Pilot completed. Final evaluation is in results/laya_final/ and results/tev1_sample_540/.
